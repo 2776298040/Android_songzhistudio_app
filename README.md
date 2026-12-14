@@ -1,2 +1,37 @@
-# Android_songzhistudio_app
-Official Android app releases for Songzhi Studio — browse resources, download classic Mini World versions, and stay updated with studio news
+# 松纸工作室 Android App
+
+资源分享、迷你世界老版本下载、签到与工作室资讯，一站轻松获取。
+
+**[前往官网下载最新版 App →](https://app.song3060.cn/)**
+
+## 软件介绍
+
+「松纸工作室」是松纸工作室官方出品的 Android 应用，方便你浏览下载《迷你世界》老版本相关资源、获取经典版本，并了解工作室最新动态。无需手动输入网址，打开应用即可浏览内容。
+
+## 主要功能
+
+- **经典旧版**：集中浏览《迷你世界》老版本资源，快速找到熟悉的经典版本。
+- **便捷下载**：提供资源下载与安装指引，让资源获取更省心。
+- **工作室资讯**：及时了解松纸工作室发布的内容和最新动态。
+- **实用工具**：内置日常小工具，方便资源管理与使用。
+
+## 下载与更新
+
+应用免费使用，支持 **Android 8.0 及以上**系统。
+
+请通过 **[App 官方下载页](https://app.song3060.cn/)** 获取最新安装包、查看软件截图和安装说明；版本信息与下载地址以官网为准。
+
+**[查看历史更新说明](https://app.song3060.cn/updates.html)**
+
+本仓库仅用于应用介绍与官方下载引导，不提供 APK、应用源码或 GitHub Releases 下载。
+
+## 官方网站
+
+- **App 官方下载页**：https://app.song3060.cn/
+- **松纸工作室官网**：https://www.song3060.com/
+
+## 权利声明
+
+「松纸工作室」App 为非开源应用。本仓库的公开不代表应用源码开源，亦不授予应用源码许可。第三方组件遵循各自的许可证。
+
+© 松纸工作室。保留所有权利。
